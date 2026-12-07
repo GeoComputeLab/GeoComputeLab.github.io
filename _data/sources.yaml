@@ -1,5 +1,8 @@
 - id: doi:10.1038/s41558-026-02788-6
-  image: "images/lyu202612.jpg" 
+  image: "images/lyu202612.jpg"
+
+- id: doi:10.1109/JSTARS.2026.3751958
+  image: "images/raj2026.jpg"
 
 - id: doi:10.1111/tgis.70394
   image: "images/vlm4s.jpg" 
