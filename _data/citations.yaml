@@ -11,7 +11,6 @@
   fangzheng-lyu: true
   plugin: orcid.py
   file: orcid.yaml
-  image: images/lyu202612.jpg
 - id: doi:10.1016/j.compenvurbsys.2026.102458
   title: 'Customized decision-making support per location''s characteristics of spatial
     accessibility: A case study of emergency healthcare in New York City'
