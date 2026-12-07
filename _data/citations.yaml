@@ -534,6 +534,24 @@
   plugin: sources.py
   file: sources.yaml
   image: images/lyu2019.jpg
+- id: doi:10.1109/JSTARS.2026.3751958
+  title: 'MURD-ViT: Multimodal Urban Retrofitting Detection Using Street View Imagery
+    and Demographic Data'
+  authors:
+  - Raj Bhattarai
+  - Shaowen Wang
+  - Yan Song
+  - Xinlin Ma
+  - Yunfan Kang
+  - Alexander Michels
+  - Fangzheng Lyu
+  publisher: IEEE Journal of Selected Topics in Applied Earth Observations and Remote
+    Sensing
+  date: '2026-01-01'
+  link: https://doi.org/hcwbvs
+  image: images/raj2026.jpg
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.5703/1288284317674
   title: Large-scale Google Street View Images for Urban Change Detection
   authors:
