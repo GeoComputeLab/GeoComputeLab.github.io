@@ -12,6 +12,25 @@
   plugin: sources.py
   file: sources.yaml
   image: images/lyu202612.jpg
+- id: doi:10.1109/jstars.2026.3751958
+  title: 'MURD-ViT: Multimodal Urban Retrofitting Detection Using Street View Imagery
+    and Demographic Data'
+  authors:
+  - Raj Bhattarai
+  - Shaowen Wang
+  - Yan Song
+  - Xinlin Ma
+  - Yunfan Kang
+  - Alexander Michels
+  - Fangzheng Lyu
+  publisher: IEEE Journal of Selected Topics in Applied Earth Observations and Remote
+    Sensing
+  date: '2026-01-01'
+  link: https://doi.org/hcwbvs
+  orcid: 0000-0001-5180-0380
+  fangzheng-lyu: true
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1016/j.compenvurbsys.2026.102458
   title: 'Customized decision-making support per location''s characteristics of spatial
     accessibility: A case study of emergency healthcare in New York City'
