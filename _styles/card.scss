@@ -50,3 +50,9 @@
   margin-top: -10px !important;
   font-style: italic;
 }
+
+/* Show the full VCHI wordmark within the project card. */
+.card-image img[src*="VCHI.png"] {
+  object-fit: contain;
+  object-position: center;
+}
