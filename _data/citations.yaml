@@ -553,7 +553,7 @@
   plugin: sources.py
   file: sources.yaml
   image: images/lyu2019.jpg
-- id: doi:10.1109/JSTARS.2026.3751958
+- id: doi:10.1109/Jstars.2026.3751958
   title: 'MURD-ViT: Multimodal Urban Retrofitting Detection Using Street View Imagery
     and Demographic Data'
   authors:
